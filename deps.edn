@@ -1,13 +1,13 @@
 {:paths ["src" "resources"]
- :deps {org.clojure/clojure                 {:mvn/version "1.12.6"}
+ :deps {org.clojure/clojure                 {:mvn/version "1.12.7"}
         org.apache.commons/commons-pool2    {:mvn/version "2.13.1"}
         org.duct-framework/main             {:mvn/version "0.4.9"}
         org.duct-framework/module.logging   {:mvn/version "0.6.6"}
         org.duct-framework/module.sql       {:mvn/version "0.9.1"}
         org.duct-framework/module.web       {:mvn/version "0.13.7"}
         org.duct-framework/test             {:mvn/version "0.1.0"}
-        org.postgresql/postgresql           {:mvn/version "42.7.14"}
-        org.replikativ/boring               {:mvn/version "0.1.31"}
+        org.postgresql/postgresql           {:mvn/version "42.7.15"}
+        org.replikativ/boring               {:mvn/version "0.1.39"}
         org.suskalo/coffi                   {:mvn/version "1.0.615"}
         com.cognitect/anomalies             {:mvn/version "0.1.12"}
         com.github.hden/ulid                {:mvn/version "0.1.0"}

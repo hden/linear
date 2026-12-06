@@ -11,6 +11,6 @@
   },
   "devDependencies": {
     "@secretlint/secretlint-rule-preset-recommend": "13.1.0",
-    "secretlint": "14.0.1"
+    "secretlint": "14.1.0"
   }
 }
